@@ -1,0 +1,8 @@
+[
+ {"name":"Линия · Рост","min":50000,"rates":[14.2,14.6,14.5,13],"cap":true,"add":false,"take":false},
+ {"name":"Маяк · Фикс","min":10000,"rates":[14.9,15.2,15,14],"cap":false,"add":false,"take":false},
+ {"name":"Контур · Резерв","min":1000,"rates":[12,12.4,12.8,12],"cap":true,"add":true,"take":true},
+ {"name":"Сфера · Баланс","min":10000,"rates":[13.7,14,13.8,13.2],"cap":true,"add":true,"take":false},
+ {"name":"Вектор · Капитал","min":1000000,"rates":[15,15.4,15.2,14.1],"cap":true,"add":false,"take":false},
+ {"name":"Полюс · Свобода","min":30000,"rates":[13,13.2,13.4,12.7],"cap":false,"add":false,"take":true}
+]
