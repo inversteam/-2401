@@ -1,0 +1,17 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Вкладомер — сравнение вкладов</title><link rel="stylesheet" href="/style.css">
+<header><strong><svg width="29" height="27" viewBox="0 0 29 27" aria-hidden="true"><path stroke="#007961" stroke-width="6" d="M4 26V15M14 26V8M24 26V1"/></svg> Вкладомер</strong><small>Учебный каталог • 6 банков</small></header>
+<main><h1>Сравнение вкладов</h1>
+<p>Банки и ставки вымышлены. Доход рассчитан до налогов, без движения средств.</p>
+<form id="filters">
+<div class="grid"><label>Сумма, ₽<input name="amount" type="number" min="1" max="999999999" required value="500000"></label>
+<label>Срок<select name="term"><option value="3">3 месяца</option><option value="6">6 месяцев</option><option value="12" selected>12 месяцев</option><option value="24">24 месяца</option></select></label>
+<label>Дата открытия<input name="start" type="date" min="2000-01-01" max="2099-12-31" required value="2026-12-31"></label>
+<button>Сравнить</button></div>
+<div class="checks"><label><input type="checkbox" name="add"> Пополнение</label><label><input type="checkbox" name="take"> Частичное снятие</label><label><input type="checkbox" name="cap"> Капитализация</label></div>
+<details><summary>Добавить свой вклад</summary><div class="checks"><label>Ставка, % годовых <input type="number" name="own" min="0" max="99.99" step=".01" placeholder="Например, 14"></label><label><input type="checkbox" name="monthly"> Капитализация</label><label><input type="checkbox" name="ownadd"> Пополнение</label><label><input type="checkbox" name="owntake"> Снятие</label></div>Оставьте ставку пустой, чтобы убрать свой вклад.</details>
+</form>
+<div class="bar"><h2 id="count" aria-live="polite"></h2><select aria-label="Сортировка" id="sort"><option value="income">По доходу ↓</option><option value="rate">По ставке ↓</option></select></div>
+<section id="results"></section>
+<footer>Проценты начисляются со следующего дня по дату возврата включительно. При капитализации проценты добавляются ежемесячно, иначе выплачиваются в конце срока. Расчёт использует 365 или 366 дней в году. Условия конкретного договора могут отличаться.</footer></main>
+<script src="/main.js"></script></html>
